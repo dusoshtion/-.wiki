@@ -1,0 +1,21 @@
+Welcome to the - wiki!
+The Wika application makes it easy for you to do some things that other applications cannot provide 
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" type="text/css" href="asciinema-player.css" />
+</head>
+<body>
+  <div id="player"></div>
+  <script src="asciinema-player.min.js"></script>
+  <script>
+    AsciinemaPlayer.create(
+      '/assets/341229.cast',
+      document.getElementById('player'),
+      { cols: 168, rows: 46 }
+    );
+  </script>
+</body>
+</html>
